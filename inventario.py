@@ -1,3 +1,5 @@
+# Estudiante: Juan Camilo Mejia Rodriguez
+# Fundamentos de Programacion (213022), grupo 213022_639 - Fase 5, Problema 3
 # Problema 3: reabastecimiento de inventarios (datos ficticios)
 # Cada fila: [codigo, nombre, stock_actual, stock_minimo]
 inventario = [
